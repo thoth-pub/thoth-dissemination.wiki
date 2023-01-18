@@ -3,8 +3,8 @@ This is a quick guide to Project Manager responsibilities for the process of aut
 **This guide is a draft. The automated dissemination process is not yet fully finalised or enabled. Not all links work yet.**
 
 The Project Manager's main responsibilities are:
-1. [[On the first day of the month, check that the automated process ran, and check the outcome.|Checking runs]]
-2. [[When required, maintain and update the automated process.|Maintenance]]
+1. [[On the first day of the month, check that the automated process ran, and check the outcome.|Automated-dissemination:-quick-guide#checking-runs]]
+2. [[When required, maintain and update the automated process.|Automated-dissemination:-quick-guide#maintenance]]
 
 ## Checking runs
 - Go to https://github.com/thoth-pub/thoth-dissemination/actions/workflows/bulk_ia_upload.yml. The first entry in the list of "workflow runs" should be the most recent run, and its date should be a little after midnight that day.
@@ -17,21 +17,21 @@ The Project Manager's main responsibilities are:
 - Clicking on a part shows the log of what happened when it was run. Points in the log where failures occurred are marked with a red cross. The last few lines of the log usually contain error messages explaining the failure.
 
 ### Interpreting error messages
-Errors may occur for a variety of reasons. The automated process may have been set up incorrectly, the Thoth record for the work to be uploaded may be incomplete, the Internet Archive may be experiencing a temporary outage, and so on. Error messages should describe the problem, giving hints as to how to resolve it.
+- Errors may occur for a variety of reasons. The automated process may have been set up incorrectly, the Thoth record for the work to be uploaded may be incomplete, the Internet Archive may be experiencing an outage, and so on. Error messages should describe the problem, giving hints as to how to resolve it.
 
-__Example__: "Error uploading to Internet Archive: credentials may be incorrect"  
+- __Example__: "Error uploading to Internet Archive: credentials may be incorrect"  
 __Meaning__: The process failed to log in to the Internet Archive, so was not allowed to upload.  
 __Action required__: The Project Manager or Thoth development team need to check that the login details are present and correct in https://github.com/thoth-pub/thoth-dissemination/settings/secrets/actions.  
 
-__Example__: "No PDF Full Text URL found for Work"  
+- __Example__: "No PDF Full Text URL found for Work"  
 __Meaning__: The Thoth record for the work to be uploaded doesn't include a PDF Publication with a canonical Location containing a Full Text URL. The process needs this in order to retrieve a copy of the PDF of the work which it can then upload to the Internet Archive.  
 __Action required__: The Project Manager needs to inform the publisher of the work about the problem. The Thoth ID of the work is displayed in the log, and also in the name of the process part. If the publisher then corrects the Thoth record, the Project Manager can use the "Re-run jobs" option on the main page of the failed run to retry the upload. They should then check whether it succeeds or fails as above.
 
-__Example__: "Error uploading to Internet Archive: We encountered an internal error. Please try again."  
+- __Example__: "Error uploading to Internet Archive: We encountered an internal error. Please try again."  
 __Meaning__: The process didn't work as expected, seemingly due to a problem at the Internet Archive's end.  
 __Action required__: The problem may be temporary, so the Project Manager can try "Re-run jobs" as above and see if the retried upload succeeds. Otherwise, they should inform the Thoth development team, who may need to contact the Internet Archive for help.
 
-If in doubt, ask the Thoth development team.
+- If in doubt, ask the Thoth development team.
 
 ## Maintenance
 - The process can be enabled and disabled at https://github.com/thoth-pub/thoth-dissemination/actions/workflows/bulk_ia_upload.yml.
