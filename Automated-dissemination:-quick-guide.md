@@ -7,7 +7,7 @@ The Project Manager's main responsibilities are:
 2. [[When required, maintain and update the automated process.|Automated-dissemination:-quick-guide#maintenance]]
 
 ## Checking runs
-- Go to https://github.com/thoth-pub/thoth-dissemination/actions/workflows/bulk_ia_upload.yml. The first entry in the list of "workflow runs" should be the most recent run, and its date should be a little after midnight that day.
+- Go to https://github.com/thoth-pub/thoth-dissemination/actions/workflows/bulk_ia_upload.yml. The first entry in the list of "workflow runs" should be the most recent run, and its date should be a little after midnight on the first day of the month.
 - If the process has not run for this month, inform the development team.
 - If the process has run and is marked with a green tick, the full process completed successfully. No further action is required.
 - If the process has run and is marked with a red cross, part(s) of the process failed. Click on the entry to find out more.  
