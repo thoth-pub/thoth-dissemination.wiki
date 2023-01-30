@@ -1,7 +1,5 @@
 This is a quick guide to Project Manager responsibilities for the process of automated dissemination to the Internet Archive. More detailed information can be found in [the workflow document](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination).
 
-**This guide is a draft. The automated dissemination process is not yet fully finalised or enabled. Not all links work yet.**
-
 The Project Manager's main responsibilities are:
 1. [[On the first day of the month, check that the automated process ran, and check the outcome.|Automated-dissemination:-quick-guide#checking-runs]]
 2. [[When required, maintain and update the automated process.|Automated-dissemination:-quick-guide#maintenance]]
