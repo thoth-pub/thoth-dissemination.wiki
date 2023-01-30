@@ -1,7 +1,5 @@
 This page explains the process for automated dissemination of Thoth works to other platforms, and denotes the steps the Project Manager needs to take to ensure it runs smoothly.
 
-**This workflow document is a draft. The automated dissemination process is not yet fully finalised or enabled. Not all links work yet.**
-
 ## Background
 
 At present, works are only automatically disseminated to the Internet Archive. So far, Open Book Publishers and punctum have opted in; more publishers can easily be added. The automated process runs shortly after midnight on the first day of every month. It aims to identify and disseminate all works published in the previous month (i.e. since the last time the process was run).
