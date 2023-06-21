@@ -5,11 +5,13 @@ The Project Manager's main responsibilities are:
 2. [[When required, maintain and update the automated process.|Automated-dissemination:-quick-guide#maintenance]]
 
 ## Checking runs
-- Go to https://github.com/thoth-pub/thoth-dissemination/actions/workflows/bulk_ia_upload.yml. The first entry in the list of "workflow runs" should be the most recent run, and its date should be a little after midnight on the first day of the month.
+- Go to https://github.com/thoth-pub/thoth-dissemination/actions/workflows/ia_bulk_disseminate.yml. The first entry in the list of "workflow runs" should be the most recent run, and its date should be a little after midnight on the first day of the month.
 - If the process has not run for this month, inform the development team.
 - If the process has run and is marked with a green tick, the full process completed successfully. No further action is required.
 - If the process has run and is marked with a red cross, part(s) of the process failed. Click on the entry to find out more.  
     <img title="Here, the most recent run was last month, and it failed." src="https://user-images.githubusercontent.com/73792779/213200872-9f641849-1d72-43da-aa6b-99beb748cd00.png" width="500">
+
+_Note that the process was originally named `bulk_ia_upload` rather than `ia_bulk_disseminate`. The screenshots throughout reflect this._
 
 ### Investigating failed runs
 - The process has multiple parts. Parts which succeeded are marked with a green tick, and parts which failed are marked with a red cross. Click on a failed part to find out more.  
@@ -37,7 +39,7 @@ __Action required__: The problem may be temporary, so the Project Manager can tr
 - If in doubt, ask the Thoth development team.
 
 ## Maintenance
-- The process can be enabled and disabled at https://github.com/thoth-pub/thoth-dissemination/actions/workflows/bulk_ia_upload.yml.  
+- The process can be enabled and disabled at https://github.com/thoth-pub/thoth-dissemination/actions/workflows/ia_bulk_disseminate.yml.  
     <img title="Enabling the workflow" src="https://user-images.githubusercontent.com/73792779/213202526-c4beef87-c823-482f-8c0b-3ae0d8820d1a.png" width="500"> <img title="Disabling the workflow" src="https://user-images.githubusercontent.com/73792779/213202435-03cf5092-7d90-4786-b50f-d8dbcd32c25d.png" width="500">
-- The list of publishers who have opted in to automatic upload is stored under the "ENV_PUBLISHERS" repository variable at https://github.com/thoth-pub/thoth-dissemination/settings/variables/actions. If a new publisher wants to join the scheme, the Project Manager can add their Thoth Publisher ID to this list.
-- The "ENV_EXCEPTIONS" repository variable at the same link stores a list of works which should be excluded from the automatic upload process. At the moment, these only comprise legacy publications with no uploadable PDF version. (Attempting to upload them would fail due to the lack of PDF.) The Project Manager can add additional Thoth Work IDs to this list if required.
+- The list of publishers who have opted in to automatic upload is stored under the "IA_ENV_PUBLISHERS" repository variable at https://github.com/thoth-pub/thoth-dissemination/settings/variables/actions. If a new publisher wants to join the scheme, the Project Manager can add their Thoth Publisher ID to this list.
+- The "IA_ENV_EXCEPTIONS" repository variable at the same link stores a list of works which should be excluded from the automatic upload process. At the moment, these only comprise legacy publications with no uploadable PDF version. (Attempting to upload them would fail due to the lack of PDF.) The Project Manager can add additional Thoth Work IDs to this list if required.
