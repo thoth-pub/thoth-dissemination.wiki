@@ -22,7 +22,7 @@ Works which have been successfully disseminated via this process may be made vis
 
 ### Managing publisher opt-ins
 
-- The list of publishers who have opted in to automatic upload for each platform is stored under the **[XX]_ENV_PUBLISHERS* repository variable at https://github.com/thoth-pub/thoth-dissemination/settings/variables/actions (where **XX** represents the platform name, as above).
+- The list of publishers who have opted in to automatic upload for each platform is stored under the **[XX]_ENV_PUBLISHERS** repository variable at https://github.com/thoth-pub/thoth-dissemination/settings/variables/actions (where **XX** represents the platform name, as above).
 - If a new publisher wants to join the scheme, the Project Manager can add their Thoth Publisher ID to the relevant list(s).
 
 ### Handling dissemination failures
