@@ -5,7 +5,7 @@ Examples in this document are based on the [Internet Archive dissemination proce
 _Note that the IA process was originally named `bulk_ia_upload` rather than `ia_bulk_disseminate`. The screenshots throughout reflect this._
 
 ## Checking runs
-- Go to the relevant Action page for the process to be checked (e.g. [Internet Archive](https://github.com/thoth-pub/thoth-dissemination/actions/workflows/ia_bulk_disseminate.yml)). The first entry in the list of "workflow runs" should be the most recent run.
+- Go to the relevant Action page ([see table](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination#dissemination-platforms)) for the process to be checked (e.g. [Internet Archive](https://github.com/thoth-pub/thoth-dissemination/actions/workflows/ia_bulk_disseminate.yml)). The first entry in the list of "workflow runs" should be the most recent run.
 - If the process has not run on schedule, inform the development team.
 - If the process has run and is marked with a green tick, the full process completed successfully. No further action is required.
 - If the process has run and is marked with a red cross, part(s) of the process failed. Click on the entry to find out more.  
