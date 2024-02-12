@@ -1,0 +1,37 @@
+This document explains how the Project Manager can check the status of automated dissemination attempts, and take action on failures. More detailed information on automated dissemination can be found in [the workflow document](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination).
+
+Examples in this document are based on the [Internet Archive dissemination process](https://github.com/thoth-pub/thoth-dissemination/actions/workflows/ia_bulk_disseminate.yml). Processes for other target platforms function similarly.
+
+_Note that the IA process was originally named `bulk_ia_upload` rather than `ia_bulk_disseminate`. The screenshots throughout reflect this._
+
+## Checking runs
+- Go to the relevant Action page for the process to be checked (e.g. [Internet Archive](https://github.com/thoth-pub/thoth-dissemination/actions/workflows/ia_bulk_disseminate.yml)). The first entry in the list of "workflow runs" should be the most recent run.
+- If the process has not run on schedule, inform the development team.
+- If the process has run and is marked with a green tick, the full process completed successfully. No further action is required.
+- If the process has run and is marked with a red cross, part(s) of the process failed. Click on the entry to find out more.  
+    <img title="Here, the most recent run was last month, and it failed." src="https://user-images.githubusercontent.com/73792779/213200872-9f641849-1d72-43da-aa6b-99beb748cd00.png" width="500">
+
+### Investigating failed runs
+- The process has multiple parts. Parts which succeeded are marked with a green tick, and parts which failed are marked with a red cross. Click on a failed part to find out more.  
+    <img title="Here, run-script succeeded, but all the upload_to_ia parts failed." src="https://user-images.githubusercontent.com/73792779/213201329-e093332f-fa60-48a5-b333-221a875f3ee0.png" width="500">  
+
+- Clicking on a part shows the log of what happened when it was run. Points in the log where failures occurred are marked with a red cross. The last few lines of the log usually contain error messages explaining the failure.  
+    <img title="Failure occurred at the 'Run disseminator' stage." src="https://user-images.githubusercontent.com/73792779/213201606-7979c3fc-883e-4bd6-a54d-d2b8148633d3.png" width="500"> <img title="Expanding this stage shows the last lines include an ERROR." src="https://user-images.githubusercontent.com/73792779/213201638-410dc1a5-53ee-4718-b92e-945858826a4a.png" width="500">
+
+### Interpreting error messages
+- Errors may occur for a variety of reasons. The automated process may have been set up incorrectly, the Thoth record for the work to be uploaded may be incomplete, the target platform may be experiencing an outage, and so on. Error messages should describe the problem, giving hints as to how to resolve it.
+
+- __Example__: _"Error uploading to Internet Archive: credentials may be incorrect"_  
+__Meaning__: The process failed to log in to the Internet Archive, so was not allowed to upload.  
+__Action required__: The Project Manager or Thoth development team need to check that the login details are present and correct in https://github.com/thoth-pub/thoth-dissemination/settings/secrets/actions.  
+
+- __Example__: _"No PDF Full Text URL found for Work"_  
+__Meaning__: The Thoth record for the work to be uploaded doesn't include a PDF Publication with a canonical Location containing a Full Text URL. The process needs this in order to retrieve a copy of the PDF of the work which it can then upload to the target platform.  
+__Action required__: The Project Manager needs to inform the publisher of the work about the problem. The Thoth ID of the work is displayed in the log, and also in the name of the process part. If the publisher then corrects the Thoth record, the Project Manager can use the "Re-run jobs" option on the main page of the failed run to retry the upload. They should then check whether it succeeds or fails as above.  
+    <img title="Re-run jobs option" src="https://user-images.githubusercontent.com/73792779/213202787-7bbd19e9-bcc9-4f92-bc5b-0cf1cb8e0e12.png" width="700">
+
+- __Example__: _"Error uploading to Internet Archive: We encountered an internal error. Please try again."_  
+__Meaning__: The process didn't work as expected, seemingly due to a problem at the target platform's end.  
+__Action required__: The problem may be temporary, so the Project Manager can try "Re-run jobs" as above and see if the retried upload succeeds. Otherwise, they should inform the Thoth development team, who may need to contact the target platform for help.
+
+- If in doubt, ask the Thoth development team.
