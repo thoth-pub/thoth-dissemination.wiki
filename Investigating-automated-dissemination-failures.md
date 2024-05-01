@@ -36,6 +36,6 @@ __Action required__: The problem may be temporary, so the Project Manager can tr
 
 - __Example__: _"No record found for publisher [ID]: ID may be incorrect"_  
 __Meaning__: The ID may indeed be incorrect. However, this error often simply means that the Thoth GraphQL API was temporarily unavailable at the time that the process was run (so searching for the ID didn't find anything) (see [related issue](https://github.com/thoth-pub/thoth-client/issues/35)).  
-__Action required__: Double-check that the ID given in the error message refers to an existing Thoth publisher (e.g. by visiting `thoth.pub/admin/publisher/[ID]`). If not, check whether the relevant [repository variable](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination#managing-publisher-opt-ins) needs to be corrected. If the ID appears to be correct, it may be necessary to "Re-run jobs" as above.  
+__Action required__: Double-check that the ID given in the error message refers to an existing Thoth publisher (e.g. by visiting `thoth.pub/admin/publisher/[ID]`). If not, check whether the relevant [repository variable](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination#managing-publisher-opt-ins) needs to be corrected. If (or when) the ID is correct, it may be necessary to "Re-run jobs" as above.  
 
 - If in doubt, ask the Thoth development team.
