@@ -25,16 +25,17 @@ Works which have been successfully disseminated via this process may be made vis
 - The list of publishers who have opted in to automatic upload for each platform is stored under the **[XX]_ENV_PUBLISHERS** repository variable at https://github.com/thoth-pub/thoth-dissemination/settings/variables/actions (where **XX** represents the platform name, as above).
 - If a new publisher wants to join the scheme, the Project Manager can add their Thoth Publisher ID to the relevant list(s).
 - _For platforms where individual publishers share their credentials with Thoth_ (e.g. Crossref), rather than Thoth having its own credentials (e.g. Internet Archive), additional steps are required:
-  - The publisher's credentials need to be added in the appropriate format to the list of repository secrets at https://github.com/thoth-pub/thoth-dissemination/settings/secrets/actions.
-  - e.g. for Crossref, the username needs to be added as **CROSSREF_USER_[XXXX]** and the password as **CROSSREF_PW_[XXXX]**, where **XXXX** represents the publisher's Thoth ID, with hyphens changed to underscores and letters capitalised.
-  - The Thoth development team can handle this if preferred; steps noted here for full reference.
+- The publisher's credentials need to be added to the list of **repository secrets** at https://github.com/thoth-pub/thoth-dissemination/settings/secrets/actions.
+- To add a new publisher to the list of repository secrets, e.g. for Crossref, the username needs to be added as **CROSSREF_USER_[XXXX]** and the password as **CROSSREF_PW_[XXXX]**, where **XXXX** represents the publisher's Thoth ID, with hyphens changed to underscores and letters capitalised.
+- To add the publisher's credentials, add the value of the secret (e.g. username or password in appropriate format) using the free-text box. 
+- The Thoth development team can handle this if preferred; steps noted here for full reference.
 
 ### Handling dissemination failures
 
 - The Project Manager should [configure their GitHub settings](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications#github-actions-notification-options) so that they will receive alert emails if any of the processes fails. For the processes which only run once a month, it is also worth actively checking their status on the day of the run, by viewing the relevant Action page.
 - [Detailed instructions on investigating failures are available here.](https://github.com/thoth-pub/thoth-dissemination/wiki/Investigating-automated-dissemination-failures)
 - _For Crossref_, the process itself may succeed, but Crossref may later report back an error via email to `distribution@thoth.pub` (an alias of `info@thoth.pub`). Email filters ensure that any such emails go into the subfolder **Crossref submissions > Error reports**. This subfolder should be regularly checked in case of errors which the publisher needs to rectify. Once any error report email has been dealt with, it can be moved to the subfolder **Crossref submissions > Checked**.
-  - Crossref have some helpful documentation on [troubleshooting error reports](https://www.crossref.org/documentation/register-maintain-records/verify-your-registration/troubleshooting-submissions/).
+- Crossref have some helpful documentation on [troubleshooting error reports](https://www.crossref.org/documentation/register-maintain-records/verify-your-registration/troubleshooting-submissions/).
 
 ### Other maintenance
 
