@@ -27,7 +27,7 @@ __Action required__: The Project Manager or Thoth development team need to check
 
 - __Example__: _"No PDF Full Text URL found for Work"_  
 __Meaning__: The Thoth record for the work to be uploaded doesn't include a PDF Publication with a canonical Location containing a Full Text URL. The process needs this in order to retrieve a copy of the PDF of the work which it can then upload to the target platform.  
-__Action required__: The Project Manager needs to inform the publisher of the work about the problem. The Thoth ID of the work is displayed in the log, and also in the name of the process part. If the publisher then corrects the Thoth record, the Project Manager can use the "Re-run jobs" option on the main page of the failed run to retry the upload. They should then check whether it succeeds or fails as above.  
+__Action required__: The Project Manager needs to inform the publisher of the work about the problem. The Thoth ID of the work is displayed in the log, and also in the name of the process part. If the publisher then corrects the Thoth record, the Project Manager can use the "Re-run jobs" option on the main page of the failed run to retry the upload of the work. They should then check whether it succeeds or fails as above.  
     <img title="Re-run jobs option" src="https://user-images.githubusercontent.com/73792779/213202787-7bbd19e9-bcc9-4f92-bc5b-0cf1cb8e0e12.png" width="700">
 
 - __Example__: _"Error uploading to Internet Archive: We encountered an internal error. Please try again."_  
