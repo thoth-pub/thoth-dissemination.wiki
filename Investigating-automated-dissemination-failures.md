@@ -39,11 +39,11 @@ __Meaning__: The ID may indeed be incorrect. However, this error often simply me
 __Action required__: Double-check that the ID given in the error message refers to an existing Thoth publisher (e.g. by visiting `thoth.pub/admin/publisher/[ID]`). If not, check whether the relevant [repository variable](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination#managing-publisher-opt-ins) needs to be corrected. If (or when) the ID is correct, it may be necessary to "Re-run jobs" as above.  
 
 - __Example__: _"Not a valid Crossref DOI prefix: [prefix]"_  
-__Meaning__: The DOI entered in Thoth for this work has a publisher prefix which doesn't match any publisher prefixes registered in Crossref. 
-__Action required__: Check if the prefix is registered to a different DOI agency (e.g. DataCite), rather than to Crossref. If so, it's meaningless to submit DOI information for this work to Crossref. The Project Manager should add the Thoth ID for the work to **CR_ENV_EXCEPTIONS**, as mentioned in [the main workflow document](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination#other-maintenance). 
+__Meaning__: The DOI entered in Thoth for this work has a publisher prefix which doesn't match any publisher prefixes registered in Crossref.  
+__Action required__: Check if the prefix is registered to a different DOI agency (e.g. DataCite), rather than to Crossref. If so, it's meaningless to submit DOI information for this work to Crossref. The Project Manager should add the Thoth ID for the work to **CR_ENV_EXCEPTIONS**, as mentioned in [the main workflow document](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination#other-maintenance).  
 
-- __Example__: _"Uploaded content is unacceptable. - Syntax error detected in pdf data. You may be able to repair the pdf file with a repair tool, pdftk is one such tool."_ 
-__Meaning__: This is an Internet Archive error caused by their validity checks on uploaded PDF files. 
-__Action required__: The Project Manager needs to inform the publisher of the work about the problem, and explain that the work will not be able to be archived to Internet Archive unless they provide a "repaired" version of the PDF. If and when this is provided, inform the Thoth development team so that they can manually fix the upload; at present, it's not possible to resolve the issue by re-running the job. 
+- __Example__: _"Uploaded content is unacceptable. - Syntax error detected in pdf data. You may be able to repair the pdf file with a repair tool, pdftk is one such tool."_  
+__Meaning__: This is an Internet Archive error caused by their validity checks on uploaded PDF files.  
+__Action required__: The Project Manager needs to inform the publisher of the work about the problem, and explain that the work will not be able to be archived to Internet Archive unless they provide a "repaired" version of the PDF. If and when this is provided, inform the Thoth development team so that they can manually fix the upload; at present, it's not possible to resolve the issue by re-running the job.  
 
 - If in doubt, ask the Thoth development team.
