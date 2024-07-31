@@ -34,6 +34,10 @@ __Action required__: The Project Manager needs to inform the publisher of the wo
 __Meaning__: The process didn't work as expected, seemingly due to a problem at the target platform's end.  
 __Action required__: The problem may be temporary, so the Project Manager can try "Re-run jobs" as above and see if the retried upload succeeds. Otherwise, they should inform the Thoth development team, who may need to contact the target platform for help.
 
+- __Example__: _"ssl.SSLEOFError: EOF occurred in violation of protocol"_  
+__Meaning__: This error sometimes occurs with SWORDv2 workflows (e.g. Cambridge University Library), and may indicate that the connection to the platform was lost before the upload attempt could complete.  
+__Action required__: The problem may be temporary, so try "Re-run jobs", as above.  
+
 - __Example__: _"No record found for publisher [ID]: ID may be incorrect"_  
 __Meaning__: The ID may indeed be incorrect. However, this error often simply means that the Thoth GraphQL API was temporarily unavailable at the time that the process was run (so searching for the ID didn't find anything) (see [related issue](https://github.com/thoth-pub/thoth-client/issues/35)).  
 __Action required__: Double-check that the ID given in the error message refers to an existing Thoth publisher (e.g. by visiting `thoth.pub/admin/publisher/[ID]`). If not, check whether the relevant [repository variable](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination#managing-publisher-opt-ins) needs to be corrected. If (or when) the ID is correct, it may be necessary to "Re-run jobs" as above.  
