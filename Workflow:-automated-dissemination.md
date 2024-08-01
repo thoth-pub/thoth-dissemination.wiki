@@ -26,8 +26,9 @@ Works which have been successfully disseminated via this process may be made vis
 - If a new publisher wants to join the scheme, the Project Manager can add their Thoth Publisher ID to the relevant list(s).
 - _For platforms where individual publishers share their credentials with Thoth_ (e.g. Crossref), rather than Thoth having its own credentials (e.g. Internet Archive), additional steps are required:
 - The publisher's credentials need to be added to the list of **repository secrets** at https://github.com/thoth-pub/thoth-dissemination/settings/secrets/actions.
-- To add a new publisher to the list of repository secrets, e.g. for Crossref, create new repository secrets for both the username and password. In the name box, the username needs to be added in the format **CROSSREF_USER_[XXXX]** and the password as **CROSSREF_PW_[XXXX]**, where **XXXX** represents the publisher's Thoth ID, with hyphens changed to underscores and letters capitalised.
-- To add the publisher's credentials, add the value of the secret (e.g. username or password in appropriate format) using the free-text box. 
+- Create new repository secrets for both the username and password. 
+- In the name box, e.g. for Crossref, the username needs to be added in the format **CROSSREF_USER_[XXXX]** and the password as **CROSSREF_PW_[XXXX]**, where **XXXX** represents the publisher's Thoth ID, with hyphens changed to underscores and letters capitalised.
+- Add the value of the secret (e.g. the username or password in appropriate format) using the free-text box. 
 - The Thoth development team can handle this if preferred; steps noted here for full reference.
 
 ### Handling dissemination failures
