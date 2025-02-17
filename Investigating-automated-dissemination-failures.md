@@ -52,6 +52,6 @@ __Action required__: The Project Manager needs to inform the publisher of the wo
 
 **Re-running failed jobs:** the general rule of thumb is to only ever re-run failed jobs, there is no need to re-run all jobs as those marked with a green tick have succeeded. Each job is an individual upload/dissemination. To re-run just one job - hover over the list of jobs on the left and a re-run symbol will pop up for each one:
 
-<img width="351" alt="Screenshot 2025-02-17 at 13 49 19" src="https://github.com/user-attachments/assets/11ed3285-68a2-4689-920f-ed2c608c28ea" />
+<img width="330" alt="Screenshot 2025-02-17 at 13 49 01" src="https://github.com/user-attachments/assets/c88a7c23-4bd5-4b96-b299-aef9295c5af4" />
 
 - If in doubt, ask the Thoth development team.
