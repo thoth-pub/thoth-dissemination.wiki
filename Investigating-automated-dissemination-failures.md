@@ -51,6 +51,7 @@ __Meaning__: This is an Internet Archive error caused by their validity checks o
 __Action required__: The Project Manager needs to inform the publisher of the work about the problem, and explain that the work will not be able to be archived to Internet Archive unless they provide a "repaired" version of the PDF. If and when this is provided, inform the Thoth development team so that they can manually fix the upload; at present, it's not possible to resolve the issue by re-running the job.  
 
 **Re-running failed jobs:** the general rule of thumb is to only ever re-run failed jobs, there is no need to re-run all jobs as those marked with a green tick have succeeded. Each job is an individual upload/dissemination. To re-run just one job - hover over the list of jobs on the left and a re-run symbol will pop up for each one:
+
 <img width="351" alt="Screenshot 2025-02-17 at 13 49 19" src="https://github.com/user-attachments/assets/11ed3285-68a2-4689-920f-ed2c608c28ea" />
 
 - If in doubt, ask the Thoth development team.
