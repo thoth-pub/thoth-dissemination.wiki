@@ -32,6 +32,8 @@ Works which have been successfully disseminated via this process may be made vis
   - Create new repository secrets for both the username and password.
   - In the name box, e.g. for Crossref, the username needs to be added in the format **CROSSREF_USER_[XXXX]** and the password as **CROSSREF_PW_[XXXX]**, where **XXXX** represents the publisher's Thoth ID, with hyphens changed to underscores and letters capitalised.
   - Add the value of the secret (e.g. the username or password in appropriate format) using the free-text box.
+- A similar process is required for Google Play Books, where each individual publisher has a "collection code".
+  - Create a new repository secret for each publisher's collection code. The naming format is **GOOGLE_PLAY_COLL_[XXXX]**, where **XXXX** represents the publisher's Thoth ID, with hyphens changed to underscores and letters capitalised.
 - Remember to add the publisher to the dissemination platforms table above.
 
 ### Handling dissemination failures
