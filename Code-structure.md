@@ -26,6 +26,7 @@
 * To add support for a new platform:
   * Create a new `${platform}_bulk_disseminate.yml` wrapper Action specifying the desired schedule.
   * Create a new instance of the `IDFinder` class in `obtain_new_ids.py` specifying any platform-specific restrictions on the set of works to be disseminated in each scheduled run (e.g. published since last run, updated since last run, etc).
+  * If required, add the new platform to the lists which trigger the `write-locations` and/or `send-email` follow-up tasks in `disseminate.yml`.
   * Update the [[Workflow: automated dissemination]] wiki page with any relevant information about the new platform, particularly adding it to the [[dissemination platforms | Workflow: automated dissemination#dissemination-platforms]] table.
 
 GitHub secrets/variables:
