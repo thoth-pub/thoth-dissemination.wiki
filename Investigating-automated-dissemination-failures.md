@@ -12,11 +12,9 @@ _Note that the IA process was originally named `bulk_ia_upload` rather than `ia_
     <img title="Here, the most recent run was last month, and it failed." src="https://user-images.githubusercontent.com/73792779/213200872-9f641849-1d72-43da-aa6b-99beb748cd00.png" width="500">
 
 ### Investigating failed runs
-- The process has multiple parts. Parts which succeeded are marked with a green tick, and parts which failed are marked with a red cross. Click on a failed part to find out more.  
-    <img title="Here, run-script succeeded, but all the upload_to_ia parts failed." src="https://user-images.githubusercontent.com/73792779/213201329-e093332f-fa60-48a5-b333-221a875f3ee0.png" width="500">  
+- The error will display at the bottom of the page under the heading "Dissemination error for work ID x":
 
-- Clicking on a part shows the log of what happened when it was run. Points in the log where failures occurred are marked with a red cross. The last few lines of the log usually contain error messages explaining the failure.  
-    <img title="Failure occurred at the 'Run disseminator' stage." src="https://user-images.githubusercontent.com/73792779/213201606-7979c3fc-883e-4bd6-a54d-d2b8148633d3.png" width="500"> <img title="Expanding this stage shows the last lines include an ERROR." src="https://user-images.githubusercontent.com/73792779/213201638-410dc1a5-53ee-4718-b92e-945858826a4a.png" width="500">
+
 
 ### Interpreting error messages
 - Errors may occur for a variety of reasons. The automated process may have been set up incorrectly, the Thoth record for the work to be uploaded may be incomplete, the target platform may be experiencing an outage, and so on. Error messages should describe the problem, giving hints as to how to resolve it.
