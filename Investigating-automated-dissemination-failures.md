@@ -14,6 +14,7 @@ _Note that the IA process was originally named `bulk_ia_upload` rather than `ia_
 ### Investigating failed runs
 - The error will display at the bottom of the page under the heading "Dissemination error for work ID x":
 
+<img width="1043" height="291" alt="Screenshot 2025-08-05 at 10 40 02" src="https://github.com/user-attachments/assets/8010d033-9328-400e-8dbf-ba79ddc00b18" />
 
 
 ### Interpreting error messages
