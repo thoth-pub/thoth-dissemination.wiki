@@ -35,6 +35,7 @@ Works which have been successfully disseminated via this process may be made vis
   - Add the value of the secret (e.g. the username or password in appropriate format) using the free-text box.
 - A similar process is required for Google Play Books, where each individual publisher has a "collection code".
   - Create a new repository secret for each publisher's collection code. The naming format is **GOOGLE_PLAY_COLL_[XXXX]**, where **XXXX** represents the publisher's Thoth ID, with hyphens changed to underscores and letters capitalised.
+- For JSTOR, a repository secret needs to be created for the folder name on the JSTOR FTP server. Each folder name must be given in the format following, i.e. with the Thoth publisher ID suffixed (omitting the square brackets). Note that the hyphens (-) in the Thoth publisher ID must be replaced with underscores (_): jstor_ftp_folder_[publisher_id]. The secret value is the name of the FTP folder created by JSTOR
 - Remember to add the publisher to the dissemination platforms table above.
 
 ### Handling dissemination failures
