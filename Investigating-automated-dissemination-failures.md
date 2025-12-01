@@ -49,6 +49,10 @@ __Action required__: Check if the prefix is registered to a different DOI agency
 __Meaning__: This is an Internet Archive error caused by their validity checks on uploaded PDF files.  
 __Action required__: The Project Manager needs to inform the publisher of the work about the problem, and explain that the work will not be able to be archived to Internet Archive unless they provide a "repaired" version of the PDF. If and when this is provided, inform the Thoth development team so that they can manually fix the upload; at present, it's not possible to resolve the issue by re-running the job.  
 
+- __Example__: _"Strategy for reusable workflow 'bulk-disseminate' produced [xxx] configurations which exceeds the maximum of 256 configurations."_  
+__Meaning__: This is an instance of [a known bug](https://github.com/thoth-pub/thoth-dissemination/issues/22), which occurs when over 256 works are found to require dissemination in the same run.  
+__Action required__: If all of the works genuinely need to be disseminated, this can be done manually. Find the "List of IDs found" in the logs for `obtain_new_ids` (under the step "Get list of work IDs using Python script"). Chop it up into batches of less than 256 works each. Then run `manual-disseminate` for each of these batches.  
+
 **Re-running failed jobs:** the general rule of thumb is to only ever re-run failed jobs, there is no need to re-run all jobs as those marked with a green tick have succeeded. Each job is an individual upload/dissemination. To re-run just one job - hover over the list of jobs on the left and a re-run symbol will pop up for each one:
 <img width="330" alt="Screenshot 2025-02-17 at 13 49 01" src="https://github.com/user-attachments/assets/c88a7c23-4bd5-4b96-b299-aef9295c5af4" />
 
