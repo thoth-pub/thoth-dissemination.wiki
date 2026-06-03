@@ -1,5 +1,7 @@
 This page explains how the Project Manager can check the status of automated dissemination attempts, and take action on failures. More detailed information on automated dissemination can be found in [the workflow document](https://github.com/thoth-pub/thoth-dissemination/wiki/Workflow:-automated-dissemination).
 
+Note that the tips on handling failures are also relevant for [[Semi-manual dissemination]] attempts.
+
 Examples in this document are based on the [Internet Archive dissemination process](https://github.com/thoth-pub/thoth-dissemination/actions/workflows/ia_bulk_disseminate.yml). Processes for other target platforms function similarly.
 
 _Note that the IA process was originally named `bulk_ia_upload` rather than `ia_bulk_disseminate`. The screenshots throughout reflect this._
