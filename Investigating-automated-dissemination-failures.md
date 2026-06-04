@@ -24,7 +24,7 @@ _Note that the IA process was originally named `bulk_ia_upload` rather than `ia_
 
 - __Example__: _"Error uploading to [platform]: credentials may be incorrect"_  
 __Meaning__: The process failed to log in to the target dissemination platform, so was not allowed to upload.  
-__Action required__: The Project Manager or Thoth development team need to check that the login details are present and correct in https://github.com/thoth-pub/thoth-dissemination/settings/secrets/actions.  
+__Action required__: The Project Manager or Thoth development team need to check that the login details are present and correct in https://github.com/thoth-pub/thoth-dissemination/settings/secrets/actions. Note that this message may also occur as a result of unexpected temporary glitches unrelated to credentials problems, so it may be worth attempting "Re-run jobs" (see below) if no obvious credentials are missing.  
 
 - __Example__: _"No PDF Full Text URL found for Work"_  
 __Meaning__: The Thoth record for the work to be uploaded doesn't include a PDF Publication with a canonical Location containing a Full Text URL. The process needs this in order to retrieve a copy of the PDF of the work which it can then upload to the target platform.  
@@ -50,6 +50,10 @@ __Action required__: Check if the prefix is registered to a different DOI agency
 - __Example__: _"Uploaded content is unacceptable. - Syntax error detected in pdf data. You may be able to repair the pdf file with a repair tool, pdftk is one such tool."_  
 __Meaning__: This is an Internet Archive error caused by their validity checks on uploaded PDF files.  
 __Action required__: The Project Manager needs to inform the publisher of the work about the problem, and explain that the work will not be able to be archived to Internet Archive unless they provide a "repaired" version of the PDF. If and when this is provided, inform the Thoth development team so that they can manually fix the upload; at present, it's not possible to resolve the issue by re-running the job.  
+
+- __Example__: _"Figshare API error (HTTP status 422) "Invalid params: ""_  
+__Meaning__: This is an instance of a known bug in Figshare, which we have contacted Figshare Support about but unfortunately not been able to resolve. It usually occurs when one of the work contributors has a common name which matches multiple existing author records within Figshare.  
+__Action required__: No workaround, currently. Make a note that the work could not successfully be disseminated to Figshare, and consider contacting Figshare Support again.  
 
 - __Example__: _"Strategy for reusable workflow 'bulk-disseminate' produced [xxx] configurations which exceeds the maximum of 256 configurations."_  
 __Meaning__: This is an instance of [a known bug](https://github.com/thoth-pub/thoth-dissemination/issues/22), which occurs when over 256 works are found to require dissemination in the same run.  
